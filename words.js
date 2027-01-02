@@ -85,6 +85,7 @@ window.ULANA_WORDS = {
     believe: ["two-hula.jpg", "Two hula dancers on a lawn, arms raised, smiling", 1080, 1351, "50% 74%"],
     people: ["d-hula.jpg", "A hula dancer in a haku lei, laughing as she dances at night", 900, 1350, "50% 34%"],
     show: ["dscf4948.jpg", "Three Tahitian dancers smiling in a line", 900, 1350, "50% 62%"],
+    credits: { open: "© HawaiiMediaCollective", "kahiko.jpg": "© HawaiiMediaCollective" }, // the photographer's terms: this line on every use of the conch photo (N-576)
     moves: [["kahiko.jpg", 1920, 2290, "46% 0", "A performer in ti leaf lei blowing a conch shell", 1],
             ["hula-tall.jpg", 1240, 1550, "50% 30%", "A hula dancer smiling, one arm raised"],
             ["white-front.jpg", 1280, 1600, "50% 30%", "A dancer of ʻori Tahiti in a white pāreu and headdress"]],
